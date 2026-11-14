@@ -1,0 +1,396 @@
+
+================================================================================
+LENS: product (default)
+================================================================================
+
+DM 1 — FIRST TOUCH
+(Pick lens in BB dashboard when creating link. Tag BB notes with lens.)
+
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing one product question: how does a user decide an agent is safe enough to execute — and what makes that feel credible?
+
+We're talking with a few product-minded people about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see how a run moves through trust, runtime, and reputation.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. Activation on laptop is optional if you want to see the live layer.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (product):
+• Role: "...handful of product-minded people about early contributor / founding-partner fit..."
+• How you found me: "...matched the product question we're pressure-testing — trust before agent execution..."
+• Referral (hard no): "...one product-minded person who'd enjoy pressure-testing trust UX for AI agents..."
+
+
+================================================================================
+LENS: design
+================================================================================
+
+DM 1
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing trust breakpoints — where users decide a run feels credible before and after execution.
+
+We're talking with a few design-minded people about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see where trust breakpoints and proof surfaces connect.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. One optional laptop step shows where clarity before run, feedback during run, and durable proof after output connect.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (design):
+• Role: "...handful of design-minded people about early contributor / founding-partner fit..."
+• How you found me: "...matched the trust-breakpoint question we're pressure-testing — where users decide a run feels credible..."
+• Referral (hard no): "...one design-minded person who'd enjoy pressure-testing trust surfaces for AI agents..."
+
+
+================================================================================
+LENS: engineering
+================================================================================
+
+DM 1
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing runtime scope and permission clarity before a user lets an autonomous agent execute.
+
+We're talking with a few engineering-minded people about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see runtime scope, session boundaries, and what execution commits to.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. One optional laptop step shows scoped runtime, session state, and what the confirm line actually commits to.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (engineering):
+• Role: "...handful of engineering-minded people about early contributor / founding-partner fit..."
+• How you found me: "...matched the runtime-scope question we're pressure-testing — permission clarity before autonomous execution..."
+• Referral (hard no): "...one engineering-minded person who'd enjoy pressure-testing runtime boundaries for AI agents..."
+
+
+================================================================================
+LENS: growth
+================================================================================
+
+DM 1
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing how discovery and reputation signals compound after a confirmed agent run in a marketplace.
+
+We're talking with a few growth-minded people about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see how one run becomes a signal others can discover and trust.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. One optional laptop step shows how ranking inputs and reputation signals compound after a confirmed run.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (growth):
+• Role: "...handful of growth-minded people about early contributor / founding-partner fit..."
+• How you found me: "...matched the signal-loop question we're pressure-testing — how discovery compounds after a confirmed run..."
+• Referral (hard no): "...one growth-minded person who'd enjoy pressure-testing marketplace discovery for AI agents..."
+
+
+================================================================================
+LENS: investor
+================================================================================
+
+DM 1
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing whether one confirmed execution can become a defensible marketplace signal loop.
+
+We're talking with a few investors about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see whether one execution can become a repeatable signal loop.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. One optional laptop step shows how usage creates the data that improves discovery and defensibility.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (investor):
+• Role: "...talking with a few investors about early contributor / founding-partner fit..."
+• How you found me: "...matched the signal-loop question we're pressure-testing — whether execution data compounds into marketplace moat..."
+• Referral (hard no): "...one investor who'd enjoy pressure-testing marketplace signal loops for AI agents..."
+
+
+================================================================================
+LENS: founder
+================================================================================
+
+DM 1
+Hey {FirstName},
+
+I help Alexander (CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/) with early product conversations.
+
+Tailormind is building DAAM, a PoC-stage AI agent marketplace. We're pressure-testing where the first repeatable marketplace motion should start — trust, runtime, or growth.
+
+We're talking with a few founders about early contributor / founding-partner fit (paid scope or equity depending on involvement).
+
+Your background looked relevant. Open to a quick look at a private marketplace map before I introduce you to Alexander?
+
+
+DM 2 — yes / sure branch
+Hi {FirstName},
+
+Great — instead of a deck, we put together a private DAAM marketplace map.
+
+Skim the architecture first. If it's interesting, one optional laptop step activates the live layer — you'll see where the first repeatable marketplace motion could start.
+
+Sending the link next.
+
+
+DM 2 — tell me more branch
+Hi {FirstName},
+
+It's a private PoC map of how DAAM is thinking about agent discovery, execution, trust, and reputation — not a pitch deck.
+
+You skim the static map first. One optional laptop step shows which node could create the fastest proof from real users.
+
+Worth a look?
+
+
+Per-lens FAQ snippets (founder):
+• Role: "...talking with a few founders about early contributor / founding-partner fit..."
+• How you found me: "...matched the wedge question we're pressure-testing — where the first repeatable marketplace motion should start..."
+• Referral (hard no): "...one founder who'd enjoy pressure-testing marketplace wedges for AI agents..."
+
+
+================================================================================
+SHARED (all lenses)
+================================================================================
+
+BRANCH: send it / link? / yes send it
+(Skip the teach message. Send link only — see DM 3 below.)
+
+
+DM 3 — LINK ONLY
+(Send after DM 2 "yes/sure" branch, or after "worth a look?" yes, or after "send it".)
+
+Here's your preview:
+https://daam-pre-nav.vercel.app/?t={paste token from BB dashboard / Outbound links}
+
+You should land on the marketplace map — that's how you know you're in the right place. Just skim first.
+
+
+DM 4 — CALENDLY
+(Send after landing_viewed or a positive reply — not with the link.)
+
+If the map looks relevant, Alexander has a short intro slot:
+{set NEXT_PUBLIC_CALENDLY_URL — same link as email footer}
+
+Activation on the page is optional — only if you want the live layer before you meet.
+
+
+================================================================================
+COMMON QUESTIONS (off the main path — paste and personalize)
+================================================================================
+Tag replies in BB notes. After answering, return to the main path when possible
+(DM 3 link → skim → DM 4 Calendly). Do not invent comp numbers or equity %.
+Use per-lens FAQ snippets above for role / how you found me / referral answers.
+
+
+--- Before they open the link ---
+
+Q: What's the role? / Is this a job posting?
+A: Not an open req. We're at PoC and talking with a handful of {lens-fit} people about early contributor / founding-partner fit — paid scope or equity depending on depth. Short preview + intro call first; scope only if there's mutual fit.
+(See per-lens FAQ snippets for {lens-fit}.)
+
+Q: Paid or equity? / What's the comp?
+A: Depends on involvement — could be paid scope, advisory equity, or deeper founding-partner shape. Nothing fixed yet; Alexander walks through that on a short call if the read is mutual.
+
+Q: How much time would this take?
+A: No preset commitment. Typical path is skim the map (10–15 min), optional activation if you want the live layer, then a short intro call. Deeper scope only if both sides want it.
+
+Q: Who is Alexander / what is Tailormind?
+A: Alexander is CEO of Tailormind — https://www.linkedin.com/in/alexander-l-72a222184/. They're building DAAM, a PoC-stage AI agent marketplace. I'm helping with early conversations, not mass recruiting.
+
+Q: How did you find me?
+A: (Use per-lens FAQ snippet above.)
+
+Q: Is this spam? / Are you recruiting?
+A: Fair question. Small outbound batch for PoC reads, not a recruiting blast. The preview is a private marketplace map on our site — skim first, no signup. Happy to skip it and do a short intro call if that's easier.
+
+Q: Can we skip the preview and just talk?
+A: Absolutely — Alexander's calendar:
+{set NEXT_PUBLIC_CALENDLY_URL — same link as email footer}
+I can still send the map after if you want context before the call — optional.
+
+Q: Can you email this instead of LinkedIn?
+A: Sure — what's the best address? Same flow: quick context, then the link when you're ready.
+
+Q: Not now / too busy
+A: Totally understood — no rush. When timing works, I can send the map outline first, then the link. The core question is how users decide an agent is safe enough to execute.
+
+Q: Not interested
+A: (Use per-lens referral FAQ snippet above.)
+
+Q: Wrong person / talk to someone else
+A: Thanks — is there someone on your team (product / design / engineering / growth) who usually takes first calls on marketplace or trust questions? Happy to keep it short either way.
+
+
+--- After they have the link (skim / page questions) ---
+
+Q: What am I supposed to do on this page?
+A: Step 1: skim the marketplace map — that's the preview. Step 2 (optional): if you want the live layer before meeting Alexander, one laptop step on the page activates it. No activation needed for the intro call.
+
+Q: This feels like homework / I don't get it
+A: Totally fair — it's not homework. Open the link and skim the map; that's enough for the preview. Activation is optional depth, not a requirement. If easier, we can do a 10-min screen share and I'll walk it live.
+
+Q: How long does this take?
+A: Skim-only is about 10–15 minutes. Optional activation is one short laptop step (~15s) if you choose it — the page labels it clearly.
+
+Q: Do I need to activate to meet Alexander?
+A: No. Skim is enough for the intro. Activation only if you want to see the live execution path before the call.
+
+Q: Can I do this on my phone?
+A: Yes for the static map. The live layer needs a laptop when you're at a keyboard — only if you choose that step.
+
+Q: Can you send a deck / PDF instead?
+A: We deliberately use the map instead of a deck — it shows how a run moves through trust, runtime, and reputation. Happy to walk it on a quick call if that's easier than the link.
+
+Q: The link doesn't work / expired
+A: Sorry about that — here's a fresh one:
+https://daam-pre-nav.vercel.app/?t={paste token from BB dashboard / Outbound links}
+You should land on the marketplace map at the top.
+
+
+--- Laptop / activation (only if they chose that step) ---
+
+Q: What's the laptop step? / Why Terminal?
+A: Optional on the page — one confirm line in Terminal (~15s) to connect a local session and unlock the live layer. Skim works without it. The page shows the exact line; nothing installs permanently.
+
+Q: Is it safe? / What does the command actually do?
+A: It verifies a local session for the demo — scoped to the preview, not open-ended access to your machine. Skim-only needs no command. If you're not comfortable, skip activation; the intro call doesn't require it.
+
+Q: I'm on Windows / I don't have Terminal
+A: The page has Windows steps too. If it's a hassle, skip it — skim is enough, or we can screen-share the live layer on a call.
+
+Q: Activation didn't work / I'm stuck at the lock
+A: No worries — skim still counts as the preview. Send me what you see (or a screenshot) and I'll help, or we can walk it live on a short call. Intro with Alexander doesn't need the live layer unlocked.
+
+
+--- Product / company (curiosity without partner fit) ---
+
+Q: How is DAAM different from Zapier agents / LangChain / another agent store?
+A: Less "another agent store" and more the decision moment: proof, permissions, and reputation before a user lets an agent execute on their behalf. The map shows that flow, not a feature list.
+
+Q: What's the business model? / Funding stage?
+A: PoC — marketplace take rate and trust infrastructure are the hypotheses. Alexander covers stage and model on the intro call; I don't want to misstate numbers in chat.
+
+Q: I'm not looking for a role but the product is interesting
+A: Perfect — no obligation on partner fit. We're mainly after a sharp read on when a user decides an agent is safe enough to execute. Skim the map and we can keep it product-only on the call.
+
+Q: NDA / confidentiality?
+A: Preview is private, not public — token link only. Formal NDA only if we go deeper on scope; happy to discuss on the call.
+
+
+--- After positive skim (before or instead of Calendly) ---
+
+Q: Looks interesting — what's next?
+A: If the map feels relevant, Alexander has a short intro slot:
+{set NEXT_PUBLIC_CALENDLY_URL — same link as email footer}
+We'd walk the same question live — activation on the page stays optional.
+
+Q: I skimmed but didn't activate — is that OK?
+A: Yes — skim is what we needed. Activation is for people who want the live layer before the call. Book when ready.
+
+Q: Can I share this link with a colleague?
+A: This one's tied to your preview — send me their name and I'll set a separate link so we can track fairly. Or intro me on LinkedIn and I'll reach out with the same one-line context.
